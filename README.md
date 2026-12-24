@@ -2,7 +2,7 @@
 
 **Fast DL** is a high-speed, multi-engine Android media downloader developed by **MD Azim** (**Powered by Lover AI**).
 
-> **Note:** This public repository hosts official signed Release APKs, update manifests, and user documentation. Source code is maintained privately.
+> **Note:** This public repository hosts the official signed Release APK, auto-update manifest, and user documentation. Source code is maintained privately.
 
 ---
 
@@ -32,8 +32,8 @@
 
 ## Download & Installation
 
-1. Open the [**Releases**](https://github.com/ajim1869471618-449307112/Fast-DL/releases/latest) page and download `Fast-DL-v1.0.0.0-release.apk`.
-2. Open the APK on your Android device (**Android 8.0 / API 26** through **Android 17 / API 37**).
+1. Download the signed Release APK directly: [**Fast-DL-v1.0.0.0-release.apk**](https://github.com/ajim1869471618-449307112/Fast-DL/raw/main/release/Fast-DL-v1.0.0.0-release.apk) (or visit [**Releases**](https://github.com/ajim1869471618-449307112/Fast-DL/releases/latest)).
+2. Open the APK on your Android device (**Android 8.0 / API 26** through **Android 17 / API 37**; `arm64-v8a` & `armeabi-v7a`).
 3. Allow **Install unknown apps** if prompted by Android.
 4. Launch **Fast DL** and grant Storage/Media and Notification permissions on first start.
 
@@ -67,7 +67,7 @@
 
 ## Publishing Future Updates (Maintainer Guide)
 
-Whenever a new signed release APK (e.g. `v1.0.0.1` or `v2.0.0.0`) is published:
-1. Create a new GitHub Release tag (e.g. `v1.0.0.1`) and attach the signed APK asset.
-2. Update `update.json` in `main` with the new `versionCode`, `versionName`, `apkUrl`, `sha256`, `sizeBytes`, and `changelog`.
-3. Existing **Fast DL** installations automatically detect the new release, enforce the update prompt, download the APK in-app, and open Android Package Installer.
+Whenever a new signed release APK (e.g. `v1.0.0.1` or `v2.0.0.0`) is ready:
+1. Update the APK inside `release/` (or upload it as an `.apk` asset on a new GitHub Release tag).
+2. Update `update.json` on `main` with the new `versionCode`, `versionName`, `apkUrl`, `sha256`, `sizeBytes`, and `changelog`.
+3. Existing **Fast DL** installations automatically detect the newer release, enforce the mandatory update gate, download the APK in-app, and launch Android Package Installer.

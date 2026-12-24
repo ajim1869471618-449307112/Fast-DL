@@ -2,8 +2,8 @@
   "versionCode": 1,
   "versionName": "v1.0.0.0",
   "forceUpdate": true,
-  "apkUrl": "https://github.com/ajim1869471618-449307112/Fast-DL/releases/download/v1.0.0.0/Fast-DL-v1.0.0.0-release.apk",
-  "sha256": "cb1a7a682cbe95fd8e1bce314a21a71d63864d9008d4d7b953ecc871992bd395",
-  "sizeBytes": 155050767,
+  "apkUrl": "https://github.com/ajim1869471618-449307112/Fast-DL/raw/main/release/Fast-DL-v1.0.0.0-release.apk",
+  "sha256": "d4ed1aa1c6e83d99e341a374bacddcdec8b5fb7277ba192983df994f0a464321",
+  "sizeBytes": 101426218,
   "changelog": "Initial release Fast DL v1.0.0.0: Multi-engine media downloader (NewPipe + yt-dlp + Native C++ NDK + Cloud Relay), Snaptube-style zero-splash Share Sheet, MP3 48k-320k/M4A/WAV/3GP/MP4 up to 4K, 11 UI languages, 4 themes, Pause/Resume queue, and mandatory GitHub auto-updater."
 }
