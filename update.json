@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "v1.0.0.0",
+  "versionCode": 2,
+  "versionName": "v1.0.1",
   "forceUpdate": true,
-  "apkUrl": "https://github.com/ajim1869471618-449307112/Fast-DL/raw/main/release/Fast-DL-v1.0.0.0-release.apk",
-  "sha256": "d4ed1aa1c6e83d99e341a374bacddcdec8b5fb7277ba192983df994f0a464321",
-  "sizeBytes": 101426218,
-  "changelog": "Initial release Fast DL v1.0.0.0: Multi-engine media downloader (NewPipe + yt-dlp + Native C++ NDK + Cloud Relay), Snaptube-style zero-splash Share Sheet, MP3 48k-320k/M4A/WAV/3GP/MP4 up to 4K, 11 UI languages, 4 themes, Pause/Resume queue, and mandatory GitHub auto-updater."
+  "apkUrl": "https://github.com/ajim1869471618-449307112/Fast-DL/raw/main/release/Fast-DL-v1.0.1-release.apk",
+  "sha256": "00ac8a048f17f4c9b1d25641c1f0b134a8260bf06ec580abebddae0b759f89a5",
+  "sizeBytes": 101468494,
+  "changelog": "Fast DL v1.0.1: High-speed parallel segmented downloader for multi-hour large files, universal OEM reliability fixes (Samsung, Xiaomi, Realme, Vivo, Infinix, Tecno, Itel, Oppo, Symphony, Walton), IPv4-first DNS + Battery Optimization controls + 4-tier storage fallback, audio ordered MP4/M4A first then MP3 then others, TalkBack focus stability, icons on every button, Share App to Friend + large developer photo in About, and APK Signature Schemes v2 + v3 + v4."
 }
