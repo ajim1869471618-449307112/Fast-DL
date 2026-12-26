@@ -1,0 +1,12 @@
+keystore.properties
+*.jks
+*.keystore
+keystore-info.txt
+local.properties
+.gradle/
+build/
+app/build/
+app/.cxx/
+.idea/
+*.iml
+.DS_Store

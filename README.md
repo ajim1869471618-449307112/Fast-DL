@@ -1,48 +1,49 @@
-# Fast DL (`v1.0.1`)
+# Fast DL (`v2.1.2`)
 
-**Fast DL** is a high-speed, multi-engine Android media downloader developed by **MD Azim** (**Powered by Lover AI**).
-
-> **Note:** This public repository hosts the official signed Release APK, auto-update manifest, and user documentation. Source code is maintained privately.
+**Fast DL** is a high-speed, multi-engine Android media downloader and background popup player written in **Pure Java + C++17 NDK** by **MD Azim** (**Powered by Lover AI**).
 
 ---
 
-## What's New in `v1.0.1`
+## What's New in `v2.1.2`
 
-- **Universal OEM Device Reliability:** Verified and tuned across **Samsung, Xiaomi (MIUI/HyperOS), Realme, Vivo, Infinix, Tecno, Itel, Oppo, Symphony, and Walton** (`arm64-v8a` & `armeabi-v7a`, IPv4-first cellular DNS, WakeLock + WifiLock, in-app Background Battery Exemption prompt, and 4-tier storage fallback).
-- **High-Speed Parallel & Multi-Hour Downloads:** Multi-stream segmented HTTP chunk transfer with resumable checkpoints, 64-bit transfer counters for multi-GB multi-hour videos, and concurrent fragment `yt-dlp` + local `FFmpeg` muxing/transcoding.
-- **Refined Format Sorting:** Audio qualities list **MP4 / M4A first**, followed by **MP3**, and then **WEBM / WAV** with file sizes shown; video qualities scale cleanly from `144p 3GP` up to `1080p Full HD` & `4K`.
-- **Accessibility & UI Polish:** Fixed TalkBack focus jumping during active downloads, added clear visual icons to every button across all screens, highlighted the developer portrait in **About**, and added **Share App to Friend** (direct APK file or download link).
-- **APK Signature Schemes v2 + v3 + v4:** Signed with v2, v3, and v4 schemes and 16 KB page-aligned for modern Android hardware.
+- **YouTube Playlist Batch Downloader:** Paste or share any YouTube playlist link (or open full playlists directly from video links) with **Select All / Deselect All**, individual track checkboxes, a global quality bar (`M4A`, `MP3 128k`, `MP3 320k`, `360p`, `720p HD`, `1080p Full HD`), per-track custom quality/MB selection, and a live **Total MB** counter on the Download button.
+- **Universal `Play` & Overlay Popup Mini-Player (AndroidX Media3):** Tap **Play** right above any format or playlist list to stream in an overlay popup box without leaving YouTube, Chrome, or your active app. Supports **Play/Pause, `-10s`, `+10s`, `Previous`, `Next`, `Download` (round-trip to quality picker), `Close`**, lock-screen/notification media controls, screen-off playback, Recents swipe auto-stop (`onTaskRemoved`), and wired/Bluetooth headphone button controls.
+- **Expanded Universal Platform Support:** Now supports **Suno AI** (`suno.com`, `suno.ai`), **StarMaker** (`starmakerstudios.com`), **Reddit**, **Pinterest**, and direct web audio/video/HLS streams (`.mp4`, `.mp3`, `.m4a`, `.webm`, `.m3u8`, HTML media tags) alongside **YouTube, Facebook, TikTok, Instagram, X (Twitter), SoundCloud, and Vimeo**.
+- **Authentic Formats & Multi-Language Audio:** Shows real extracted stream sizes and multi-language/dubbed audio tracks ordered cleanly (**MP4/M4A -> MP3 48k–320k -> WEBM/OPUS -> WAV**), plus full progressive & adaptive video ladder (**144p 3GP up to 1080p60 / 1440p / 4K HDR**), with **Last-Used Format Auto-Remember**.
+- **Zero-Fail Parallel Engine & Unlimited Smart Queue:** Instant single-tap download start, parallel adaptive video+audio downloading, automatic stream URL refresh (`403`/`410` recovery without losing MB progress), `NetworkCallback` auto-resume, unlimited smart FIFO queue (`1–3` configurable concurrent transfers), container-smart lossless muxing, and a **Share** action on every completed download.
+- **Lighter 64-Bit Release Build (`arm64-v8a`):** Dedicated 64-bit native build (`~56.7 MB`, down from 97 MB), `1.2s` fast startup, lazy extractor initialization, bounded background thread pool, and 6-hour update check caching.
 
 ---
 
 ## Key Features
 
-- **Universal Platform Support:** Download audio and video from **YouTube, Facebook, TikTok, Instagram, X (Twitter), SoundCloud, Vimeo**, and general web media links.
-- **Multi-Engine Cascading Extraction:** Automatically fails over across **NewPipeExtractor**, auto-updating **yt-dlp + FFmpeg**, **Native C++ / Direct Platform Parsers**, and **Cloud Relay Fallbacks**.
-- **Snaptube-Style Instant Share Overlay:** Tap **Share -> Fast DL** inside YouTube, TikTok, or Facebook to pick your quality without leaving the video app—no splash delay, and tapping **OK** returns you straight back to your video screen.
-- **Complete Quality Ladder (Feature Phones to 4K Smartphones):**
-  - **Audio / Music:** `M4A / MP4 Audio` (`64k` / `128k` / `256k`), `MP3` (`48k` feature phone friendly, `128k`, `192k`, `320k`), `WEBM / OPUS`, and `WAV`.
-  - **Video:** `144p 3GP`, `240p 3GP`, `360p MP4`, `480p MP4`, `720p HD MP4`, `1080p Full HD MP4`, up to `1440p 2K / 2160p 4K`.
-- **Clean File Organization:** Saves clean media files directly into `Internal Storage / Fast DL / Audio` and `Internal Storage / Fast DL / Video` (with automatic `MediaStore` fallback on scoped-storage OEMs).
-- **Advanced Transfer Manager:**
-  - **Completed:** Tap any downloaded track/video to open with Google Files, MX Player, VLC, or your favorite player.
-  - **Running:** Real-time percentage (`%`), `MB/GB` progress, transfer speed, **Stop/Pause**, and **Delete** controls without stealing TalkBack focus.
-  - **Interrupted:** Resume paused or interrupted downloads from the exact byte offset where they stopped.
-- **Personalization & Controls:**
-  - **Network Rules:** Wi-Fi only, Mobile Data only, or Wi-Fi & Mobile Data *(default)*.
-  - **4 Color Themes:** White, Black, Blue, and Red.
-  - **11 UI Languages:** English *(default)*, Bengali (বাংলা), Urdu (اردو), Spanish, Arabic, Russian, Chinese (Simplified), Chinese (Hong Kong), French, Kannada, and Turkish.
-- **Mandatory In-App GitHub Auto-Update:** Checks this repository in the background and prompts **New Version Available -> Download -> Package Installer** whenever a newer release is published.
+- **Package & SDK:** `com.azim.fast.dl` • `minSdk 26` (Android 8.0) • `compileSdk / targetSdk 37` (Android 17) • `arm64-v8a` native C++17 NDK (`16 KB` page-aligned).
+- **Clean Storage Organization:** Audio saves into `Internal Storage / Fast DL / Audio` and video saves into `Internal Storage / Fast DL / Video` with immediate `MediaStore` & gallery/music indexing.
+- **Transfer Manager:**
+  - **Completed:** `Play` in your device player, `Share` directly to friends/apps, or `Delete`.
+  - **Running:** Live `%`, transferred MB/GB, speed or queue status, **Pause**, and **Delete**.
+  - **Interrupted:** Seamless byte-range resume right from the exact stopped position.
+- **Personalization:** Wi-Fi only / Mobile Data only / Wi-Fi & Mobile Data *(default)*, Configurable Queue Concurrency (`Auto` / `1` / `2` / `3`), 4 Themes (White, Black, Blue, Red), Background Battery optimization shortcut, and 11 UI Languages.
+- **Mandatory Auto-Update Gate:** Verifies SHA-256 checksums against GitHub Releases & `update.json` and displays bulleted changelogs before installing via Android PackageInstaller.
 
 ---
 
 ## Download & Installation
 
-1. Download the signed Release APK directly: [**Fast-DL-v1.0.1-release.apk**](https://github.com/ajim1869471618-449307112/Fast-DL/raw/main/release/Fast-DL-v1.0.1-release.apk) (or visit [**Releases**](https://github.com/ajim1869471618-449307112/Fast-DL/releases/latest)).
-2. Open the APK on your Android device (**Android 8.0 / API 26** through **Android 17 / API 37**; `arm64-v8a` & `armeabi-v7a`).
-3. Allow **Install unknown apps** if prompted by Android.
-4. Launch **Fast DL**, grant Storage/Media and Notification permissions, and tap **Allow Background Downloads** if shown for Xiaomi/Realme/Vivo/Infinix/Tecno/Oppo devices.
+1. Download the signed Release APK: [**Fast-DL-v2.1.2-release.apk**](https://github.com/ajim1869471618-449307112/Fast-DL/releases/latest) (or [direct mirror](https://github.com/ajim1869471618-449307112/Fast-DL/raw/main/release/Fast-DL-v2.1.2-release.apk)).
+2. Signed with APK Signature Schemes **v2 + v3 + v4** for **arm64-v8a** Android 8.0–17+ devices.
+3. Allow **Install unknown apps** when prompted, then grant Storage/Media and Notification permissions on first launch.
+
+---
+
+## Building from Source
+
+1. Clone this repository and open it in Android Studio or build via Gradle (`compileSdk 37`, JDK 17+).
+2. Copy `keystore.properties.example` to `keystore.properties` and provide your own signing keystore details (only needed for `./gradlew assembleRelease`).
+3. Build & run tests:
+   ```bash
+   ./gradlew testDebugUnitTest assembleRelease
+   ```
 
 ---
 
@@ -50,7 +51,5 @@
 
 - **Developer:** MD Azim
 - **Powered by:** Lover AI
-- **Package ID:** `com.azim.fast.dl`
-- **Minimum Android:** API 26 (Android 8.0)
-- **Target & Compile SDK:** API 37 (Android 17)
-- **Bug Reports & Help:** Use the **WhatsApp** or **Write Email** buttons inside the app's **About** screen, or email `ajim1869471618@gmail.com`.
+- **Email:** `ajim1869471618@gmail.com`
+- **In-App Support:** Use the **WhatsApp** or **Write Email** buttons inside the **About** screen.

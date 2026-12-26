@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Black / AMOLED Theme -->
+    <color name="black_bg">#090B10</color>
+    <color name="black_card">#131722</color>
+    <color name="black_card_alt">#1B2130</color>
+    <color name="black_border">#252D40</color>
+    <color name="black_text_primary">#F8FAFC</color>
+    <color name="black_text_secondary">#94A3B8</color>
+    <color name="black_accent">#3B82F6</color>
+    <color name="black_accent_soft">#1E3A8A</color>
+
+    <!-- White / Clean Light Theme -->
+    <color name="white_bg">#F8FAFC</color>
+    <color name="white_card">#FFFFFF</color>
+    <color name="white_card_alt">#F1F5F9</color>
+    <color name="white_border">#E2E8F0</color>
+    <color name="white_text_primary">#0F172A</color>
+    <color name="white_text_secondary">#475569</color>
+    <color name="white_accent">#2563EB</color>
+    <color name="white_accent_soft">#DBEAFE</color>
+
+    <!-- Blue / Royal Ocean Theme -->
+    <color name="blue_bg">#061529</color>
+    <color name="blue_card">#0B2240</color>
+    <color name="blue_card_alt">#102E54</color>
+    <color name="blue_border">#1D477B</color>
+    <color name="blue_text_primary">#F0F7FF</color>
+    <color name="blue_text_secondary">#93C5FD</color>
+    <color name="blue_accent">#38BDF8</color>
+    <color name="blue_accent_soft">#0C4A6E</color>
+
+    <!-- Red / Crimson Theme -->
+    <color name="red_bg">#160709</color>
+    <color name="red_card">#260D11</color>
+    <color name="red_card_alt">#351319</color>
+    <color name="red_border">#521E26</color>
+    <color name="red_text_primary">#FFF5F5</color>
+    <color name="red_text_secondary">#FDA4AF</color>
+    <color name="red_accent">#F43F5E</color>
+    <color name="red_accent_soft">#881337</color>
+
+    <!-- Semantic / Brand Colors -->
+    <color name="brand_green">#16A34A</color>
+    <color name="brand_amber">#F59E0B</color>
+    <color name="brand_danger">#EF4444</color>
+    <color name="whatsapp_green">#25D366</color>
+    <color name="gmail_red">#EA4335</color>
+</resources>

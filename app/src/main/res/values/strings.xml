@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fast DL</string>
+    <string name="developer_credit">Developer MD Azim</string>
+    <string name="powered_by_credit">Powered by Lover AI</string>
+    <string name="splash_initializing">Preparing high-speed download core…</string>
+
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+    <string name="back">Back</string>
+    <string name="retry">Retry</string>
+    <string name="open">Open</string>
+    <string name="ok">OK</string>
+    <string name="paste">Paste</string>
+
+    <string name="home_hero_title">Universal Media Downloader</string>
+    <string name="home_hero_subtitle">Paste any video or audio link below, or use the Share button inside YouTube, Facebook, TikTok, or Instagram to download without leaving your app.</string>
+    <string name="paste_url_hint">Paste YouTube, Facebook, TikTok, or web link…</string>
+    <string name="fetch_and_download">Fetch Formats &amp; Download</string>
+    <string name="invalid_url_msg">Please paste a valid video or audio link first.</string>
+
+    <string name="supported_platforms_title">Universal High-Speed Download Architecture</string>
+    <string name="supported_platforms_list">• Platforms: YouTube, Facebook, TikTok, Instagram, X, Suno AI, StarMaker, Reddit, Pinterest, SoundCloud, Vimeo &amp; Web\n• Speed: Multi-stream turbo acceleration with smart auto-recovery\n• Formats: MP3 (48k–320k), M4A, WAV, WEBM, 3GP (144p/240p), MP4 (360p–4K HDR)</string>
+    <string name="storage_location_hint">Saved cleanly in: Internal Storage / Fast DL / Audio &amp; Video</string>
+    <string name="summary_counts_fmt">Completed: %1$d  •  Running: %2$d  •  Interrupted: %3$d</string>
+
+    <string name="permissions_needed_title">Permissions Required</string>
+    <string name="permissions_needed_desc">Grant storage, media, and notification access so Fast DL can save clean Audio &amp; Video files into your Fast DL folder and show live download progress.</string>
+    <string name="grant_permissions">Grant Permissions</string>
+
+    <string name="settings_network_title">Download Network Mode</string>
+    <string name="network_wifi_only">Download over Wi-Fi only</string>
+    <string name="network_mobile_only">Download over Mobile Data only</string>
+    <string name="network_wifi_and_mobile">Download over Wi-Fi and Mobile Data</string>
+
+    <string name="settings_language_title">App Language</string>
+    <string name="choose_language">Select UI Language</string>
+
+    <string name="settings_theme_title">App Color Theme</string>
+    <string name="theme_white">White</string>
+    <string name="theme_black">Black</string>
+    <string name="theme_blue">Blue</string>
+    <string name="theme_red">Red</string>
+
+    <string name="clear_completed_history">Clear Completed History</string>
+    <string name="clear_history_confirm_title">Clear Completed History?</string>
+    <string name="clear_history_confirm_msg">All completed download entries will be removed from the Completed list.</string>
+    <string name="clear_history_also_files">Also delete saved media files from storage</string>
+    <string name="history_cleared">Completed history cleared.</string>
+
+    <string name="check_for_update">Check for Update</string>
+    <string name="checking_update">Checking GitHub for updates…</string>
+    <string name="latest_version_msg">You are using the latest version (%1$s).</string>
+    <string name="update_check_failed">Unable to reach update server. Check your internet connection.</string>
+
+    <string name="update_extractor_engine">Refresh Platform Compatibility</string>
+    <string name="updating_engine">Refreshing compatibility…</string>
+    <string name="engine_updated">Media compatibility refreshed successfully!</string>
+    <string name="engine_up_to_date">Media compatibility is already up to date.</string>
+
+    <string name="tab_completed">Completed</string>
+    <string name="tab_running">Running</string>
+    <string name="tab_interrupted">Interrupted</string>
+    <string name="empty_downloads">No items in this tab yet.</string>
+
+    <string name="pause_download">Stop / Pause</string>
+    <string name="delete_download">Delete</string>
+    <string name="continue_download">Continue Download</string>
+    <string name="play_media">Play Media</string>
+    <string name="status_paused">Paused</string>
+    <string name="choose_player">Open with Player</string>
+    <string name="file_not_found">File not found on storage.</string>
+    <string name="no_player_found">No compatible media player app found.</string>
+
+    <string name="about_guide_title">How to Use Fast DL</string>
+    <string name="about_guide_step_1">1. Instant Share Download &amp; Play:\nOpen YouTube, Facebook, TikTok, Suno AI, or Chrome, tap Share, and select Fast DL. Tap Play to listen in a mini popup box or choose a quality and tap Start Download to begin instantly in the background.</string>
+    <string name="about_guide_step_2">2. Direct Link Paste:\nCopy any media link and paste it on the Fast DL home screen, then tap Fetch Formats &amp; Download to inspect every available quality and exact MB size.</string>
+    <string name="about_guide_step_3">3. All Device Formats:\nSupports feature-phone friendly 48k MP3 and 144p/240p 3GP alongside high-quality MP3 (128k–320k), M4A, WAV, WEBM, and HD/Full HD/4K MP4.</string>
+    <string name="about_guide_step_4">4. Clean Storage Folders:\nAudio tracks save directly inside Internal Storage / Fast DL / Audio, and videos save inside Internal Storage / Fast DL / Video with zero clutter files.</string>
+    <string name="about_guide_step_5">5. Smart Queue &amp; Resume:\nMonitor live MB/s speed and percentage in the Running tab, pause or delete anytime, and resume failed or paused items from Interrupted right where they stopped.</string>
+    <string name="about_guide_step_6">6. Smart Auto-Recovery &amp; Updates:\nAutomatic link refresh and network recovery keep downloads moving smoothly, with built-in updates so you always stay on the latest version.</string>
+
+    <string name="support_title">Bug Report &amp; Developer Support</string>
+    <string name="bug_report_prompt">If you find any bug or face any problem, please contact via WhatsApp or send an email.</string>
+    <string name="whatsapp_button">WhatsApp</string>
+    <string name="email_button">Write Email</string>
+    <string name="email_subject">Fast DL v2.1.2 - Bug Report / Support</string>
+    <string name="whatsapp_not_installed">WhatsApp is not installed on this device.</string>
+    <string name="email_client_missing">No email app found on this device.</string>
+
+    <string name="analyzing_link">Analyzing media link…</string>
+    <string name="fetching_formats">Extracting audio &amp; video qualities…</string>
+    <string name="section_music">Music / Audio</string>
+    <string name="section_video">Video</string>
+    <string name="start_download">Start Download</string>
+    <string name="download_started_title">Download Started</string>
+    <string name="download_started_confirm_msg">Your file is downloading in the background. Confirm to continue and return to your previous screen.</string>
+    <string name="ok_continue">OK</string>
+
+    <string name="new_version_available">New Version Available</string>
+    <string name="mandatory_update_desc">A required update is available on GitHub. Update now to continue using Fast DL safely.</string>
+    <string name="download_update">Download</string>
+    <string name="install_update">Install Update</string>
+    <string name="not_now">Not Now</string>
+    <string name="mandatory_update_blocked">Update required! You must update to the latest version to use Fast DL.</string>
+    <string name="downloading_update">Downloading update: %1$d%% (%2$s)</string>
+    <string name="install_permission_needed">Please allow "Install unknown apps" for Fast DL, then tap Install Update.</string>
+    <string name="sha256_mismatch">Downloaded APK integrity check failed. Please retry.</string>
+
+    <string name="notif_channel_downloads">Fast DL Transfers</string>
+    <string name="download_in_progress">Downloading media…</string>
+    <string name="download_complete">Download Completed</string>
+
+    <string name="err_wifi_only">Paused: Wi-Fi only mode is enabled in Settings.</string>
+    <string name="err_mobile_only">Paused: Mobile Data only mode is enabled in Settings.</string>
+    <string name="err_no_internet">No active internet connection.</string>
+
+    <string name="cancel">Cancel</string>
+    <string name="share_app_friend">Share App to Friend</string>
+    <string name="share_apk_file">Share App APK File</string>
+    <string name="share_app_link">Share Download Link</string>
+    <string name="share_preparing_apk">Preparing Fast DL APK to share…</string>
+    <string name="share_app_message">Download Fast DL %1$s — High-speed Video &amp; Music Downloader by Developer MD Azim:\n%2$s</string>
+    <string name="battery_optimization_title">Background Download Speed</string>
+    <string name="battery_optimization_desc">Allow unrestricted background running so large downloads never stop on Samsung, Xiaomi, Realme, Vivo, Infinix, Tecno, Itel, Oppo, Symphony, or Walton.</string>
+    <string name="battery_optimization_btn">Allow Background Downloads</string>
+    <string name="battery_already_unrestricted">Unrestricted background downloads active</string>
+    <string name="email_subject_fmt">Fast DL %1$s - Bug Report / Support</string>
+    <string name="settings_concurrency_title">Simultaneous Downloads Limit</string>
+    <string name="concurrency_auto">Auto (Wi-Fi: 3 / Mobile Data: 2)</string>
+    <string name="concurrency_1">1 Download at a time</string>
+    <string name="concurrency_2">Up to 2 Simultaneous Downloads</string>
+    <string name="concurrency_3">Up to 3 Simultaneous Downloads</string>
+    <string name="download_queued">Queued in line…</string>
+    <string name="share_media">Share</string>
+    <string name="playlist_detected_banner">Playlist link detected inside this URL</string>
+    <string name="playlist_open_btn">Load Playlist</string>
+    <string name="select_all">Select All</string>
+    <string name="deselect_all">Deselect All</string>
+    <string name="playlist_default_quality">Default Quality for All Tracks:</string>
+    <string name="playlist_tracks_count">%1$d / %2$d selected</string>
+    <string name="playlist_download_total">Download (%1$s)</string>
+    <string name="playlist_fetching">Loading playlist tracks…</string>
+    <string name="playlist_empty">No downloadable tracks found in playlist.</string>
+    <string name="playlist_pick_track_format">Choose Quality for Track</string>
+    <string name="playlist_loading_track_formats">Loading exact formats &amp; MB sizes…</string>
+    <string name="preset_m4a">M4A Audio</string>
+    <string name="preset_mp3_128">MP3 128k</string>
+    <string name="preset_mp3_320">MP3 320k</string>
+    <string name="preset_360p">360p MP4</string>
+    <string name="preset_720p">720p HD</string>
+    <string name="preset_1080p">1080p FHD</string>
+    <string name="total_mb_fmt">Total: %1$s</string>
+    <string name="mini_player_rewind_10">-10s</string>
+    <string name="mini_player_forward_10">+10s</string>
+    <string name="mini_player_prev">Prev</string>
+    <string name="mini_player_next">Next</string>
+    <string name="mini_player_download">Download</string>
+    <string name="mini_player_close">Close</string>
+    <string name="mini_player_buffering">Loading stream…</string>
+    <string name="mini_player_playing">Playing in background</string>
+    <string name="mini_player_paused">Paused</string>
+    <string name="mini_player_audio_only">Background Audio Ready</string>
+    <string name="mini_player_stream_error">Unable to play stream</string>
+    <string name="notif_channel_playback">Fast DL Background Player</string>
+    <string name="whats_new_title">What\'s New in This Version</string>
+</resources>

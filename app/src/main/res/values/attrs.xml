@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="fastdlBg" format="color" />
+    <attr name="fastdlCardBg" format="color" />
+    <attr name="fastdlCardAltBg" format="color" />
+    <attr name="fastdlBorder" format="color" />
+    <attr name="fastdlTextPrimary" format="color" />
+    <attr name="fastdlTextSecondary" format="color" />
+    <attr name="fastdlAccent" format="color" />
+    <attr name="fastdlAccentText" format="color" />
+    <attr name="fastdlAccentSoft" format="color" />
+</resources>

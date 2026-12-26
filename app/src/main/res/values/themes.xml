@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.FastDl.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/black_accent</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowBackground">@color/black_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="fastdlBg">@color/black_bg</item>
+        <item name="fastdlCardBg">@color/black_card</item>
+        <item name="fastdlCardAltBg">@color/black_card_alt</item>
+        <item name="fastdlBorder">@color/black_border</item>
+        <item name="fastdlTextPrimary">@color/black_text_primary</item>
+        <item name="fastdlTextSecondary">@color/black_text_secondary</item>
+        <item name="fastdlAccent">@color/black_accent</item>
+        <item name="fastdlAccentText">#FFFFFF</item>
+        <item name="fastdlAccentSoft">@color/black_accent_soft</item>
+    </style>
+
+    <style name="Theme.FastDl.White" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/white_accent</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowBackground">@color/white_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="fastdlBg">@color/white_bg</item>
+        <item name="fastdlCardBg">@color/white_card</item>
+        <item name="fastdlCardAltBg">@color/white_card_alt</item>
+        <item name="fastdlBorder">@color/white_border</item>
+        <item name="fastdlTextPrimary">@color/white_text_primary</item>
+        <item name="fastdlTextSecondary">@color/white_text_secondary</item>
+        <item name="fastdlAccent">@color/white_accent</item>
+        <item name="fastdlAccentText">#FFFFFF</item>
+        <item name="fastdlAccentSoft">@color/white_accent_soft</item>
+    </style>
+
+    <style name="Theme.FastDl.Blue" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/blue_accent</item>
+        <item name="colorOnPrimary">#061529</item>
+        <item name="android:windowBackground">@color/blue_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="fastdlBg">@color/blue_bg</item>
+        <item name="fastdlCardBg">@color/blue_card</item>
+        <item name="fastdlCardAltBg">@color/blue_card_alt</item>
+        <item name="fastdlBorder">@color/blue_border</item>
+        <item name="fastdlTextPrimary">@color/blue_text_primary</item>
+        <item name="fastdlTextSecondary">@color/blue_text_secondary</item>
+        <item name="fastdlAccent">@color/blue_accent</item>
+        <item name="fastdlAccentText">#061529</item>
+        <item name="fastdlAccentSoft">@color/blue_accent_soft</item>
+    </style>
+
+    <style name="Theme.FastDl.Red" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/red_accent</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowBackground">@color/red_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="fastdlBg">@color/red_bg</item>
+        <item name="fastdlCardBg">@color/red_card</item>
+        <item name="fastdlCardAltBg">@color/red_card_alt</item>
+        <item name="fastdlBorder">@color/red_border</item>
+        <item name="fastdlTextPrimary">@color/red_text_primary</item>
+        <item name="fastdlTextSecondary">@color/red_text_secondary</item>
+        <item name="fastdlAccent">@color/red_accent</item>
+        <item name="fastdlAccentText">#FFFFFF</item>
+        <item name="fastdlAccentSoft">@color/red_accent_soft</item>
+    </style>
+
+    <style name="Theme.FastDl.Splash" parent="Theme.FastDl.Dark">
+        <item name="android:windowBackground">@color/black_bg</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+
+    <style name="Theme.FastDl.TranslucentSheet" parent="Theme.FastDl.Dark">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.55</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+
+    <style name="Theme.FastDl.TranslucentSheet.White" parent="Theme.FastDl.White">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.50</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+
+    <style name="Theme.FastDl.TranslucentSheet.Blue" parent="Theme.FastDl.Blue">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.55</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+
+    <style name="Theme.FastDl.TranslucentSheet.Red" parent="Theme.FastDl.Red">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.55</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+</resources>

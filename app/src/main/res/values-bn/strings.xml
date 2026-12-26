@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ফাস্ট ডিএল</string>
+    <string name="developer_credit">Developer MD Azim</string>
+    <string name="powered_by_credit">Powered by Lover AI</string>
+    <string name="splash_initializing">দ্রুত ডাউনলোড সিস্টেম প্রস্তুত করা হচ্ছে…</string>
+
+    <string name="nav_downloads">ডাউনলোড</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="nav_about">অ্যাবাউট</string>
+    <string name="back">পেছনে</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="open">খুলুন</string>
+    <string name="ok">ওকে</string>
+    <string name="paste">পেস্ট</string>
+
+    <string name="home_hero_title">সর্বজনীন অডিও ও ভিডিও ডাউনলোডার</string>
+    <string name="home_hero_subtitle">নিচে যেকোনো লিংক পেস্ট করুন অথবা ইউটিউব, ফেসবুক, টিকটক বা ইনস্টাগ্রামের শেয়ার বাটনে ফাস্ট ডিএল বেছে নিয়ে সরাসরি ডাউনলোড করুন।</string>
+    <string name="paste_url_hint">ইউটিউব, ফেসবুক, টিকটক বা ওয়েব লিংক পেস্ট করুন…</string>
+    <string name="fetch_and_download">ফরম্যাট দেখুন ও ডাউনলোড</string>
+    <string name="invalid_url_msg">অনুগ্রহ করে আগে একটি সঠিক অডিও বা ভিডিও লিংক দিন।</string>
+
+    <string name="supported_platforms_title">সর্বজনীন সুপার-ফাস্ট ডাউনলোড সিস্টেম</string>
+    <string name="supported_platforms_list">• প্ল্যাটফর্ম: YouTube, Facebook, TikTok, Instagram, X, Suno AI, StarMaker, Reddit, Pinterest, SoundCloud, Vimeo ও ওয়েব\n• স্পিড: স্মার্ট মাল্টি-থ্রেড স্পিড ও স্বয়ংক্রিয় নেটওয়ার্ক রিকভারি\n• ফরম্যাট: MP3 (48k–320k), M4A, WAV, WEBM, 3GP (144p/240p), MP4 (360p–4K HDR)</string>
+    <string name="storage_location_hint">ফোল্ডার লোকেশন: Internal Storage / Fast DL / Audio ও Video</string>
+    <string name="summary_counts_fmt">কমপ্লিটেড: %1$d  •  রানিং: %2$d  •  ইন্টারাপ্টেড: %3$d</string>
+
+    <string name="permissions_needed_title">প্রয়োজনীয় পারমিশন</string>
+    <string name="permissions_needed_desc">আপনার ফোনের Fast DL ফোল্ডারে পরিচ্ছন্নভাবে অডিও ও ভিডিও সেভ করতে এবং নোটিফিকেশনে ডাউনলোড অগ্রগতি দেখাতে পারমিশন দিন।</string>
+    <string name="grant_permissions">পারমিশন দিন</string>
+
+    <string name="settings_network_title">ডাউনলোড নেটওয়ার্ক নিয়ম</string>
+    <string name="network_wifi_only">শুধু Wi-Fi দিয়ে ডাউনলোড</string>
+    <string name="network_mobile_only">শুধু Mobile Data দিয়ে ডাউনলোড</string>
+    <string name="network_wifi_and_mobile">Wi-Fi এবং Mobile Data দুটো দিয়েই ডাউনলোড</string>
+
+    <string name="settings_language_title">অ্যাপের ভাষা</string>
+    <string name="choose_language">ভাষা নির্বাচন করুন</string>
+
+    <string name="settings_theme_title">অ্যাপের কালার থিম</string>
+    <string name="theme_white">সাদা</string>
+    <string name="theme_black">কালো</string>
+    <string name="theme_blue">নীল</string>
+    <string name="theme_red">লাল</string>
+
+    <string name="clear_completed_history">কমপ্লিটেড হিস্টোরি ক্লিয়ার করুন</string>
+    <string name="clear_history_confirm_title">কমপ্লিটেড হিস্টোরি মুছবেন?</string>
+    <string name="clear_history_confirm_msg">কমপ্লিটেড ট্যাবের সব ইতিহাস মুছে যাবে এবং শুধু কমপ্লিটেড তালিকা খালি থাকবে।</string>
+    <string name="clear_history_also_files">স্টোরেজ থেকেও সেভ করা ফাইল মুছুন</string>
+    <string name="history_cleared">কমপ্লিটেড হিস্টোরি ক্লিয়ার হয়েছে।</string>
+
+    <string name="check_for_update">চেক ফর আপডেট</string>
+    <string name="checking_update">নতুন ভার্সন খোঁজা হচ্ছে…</string>
+    <string name="latest_version_msg">আপনি সর্বশেষ ভার্সন ব্যবহার করছেন (%1$s)।</string>
+    <string name="update_check_failed">আপডেট সার্ভারের সাথে সংযোগ করা যায়নি।</string>
+
+    <string name="update_extractor_engine">প্ল্যাটফর্ম সাপোর্ট রিফ্রেশ করুন</string>
+    <string name="updating_engine">সাপোর্ট আপডেট হচ্ছে…</string>
+    <string name="engine_updated">মিডিয়া সাপোর্ট সফলভাবে আপডেট হয়েছে!</string>
+    <string name="engine_up_to_date">মিডিয়া সাপোর্ট ইতিমধ্যেই সর্বশেষ ভার্সনে আছে।</string>
+
+    <string name="tab_completed">কমপ্লিটেড</string>
+    <string name="tab_running">রানিং</string>
+    <string name="tab_interrupted">ইন্টারাপ্টেড</string>
+    <string name="empty_downloads">এই তালিকায় এখনো কোনো আইটেম নেই।</string>
+
+    <string name="pause_download">থামান / পজ</string>
+    <string name="delete_download">ডিলিট</string>
+    <string name="continue_download">ডাউনলোড চালিয়ে যান</string>
+    <string name="play_media">প্লে করুন</string>
+    <string name="status_paused">বিরতি দেওয়া হয়েছে</string>
+    <string name="choose_player">প্লেয়ার দিয়ে চালু করুন</string>
+    <string name="file_not_found">ফোনে ফাইলটি পাওয়া যায়নি।</string>
+    <string name="no_player_found">উপযুক্ত মিডিয়া প্লেয়ার পাওয়া যায়নি।</string>
+
+    <string name="about_guide_title">ফাস্ট ডিএল ব্যবহারের নিয়মাবলি</string>
+    <string name="about_guide_step_1">১. সরাসরি শেয়ার ও প্লে:\nইউটিউব, ফেসবুক, টিকটক, Suno AI বা Chrome থেকে Share বাটনে টিপ দিয়ে Fast DL সিলেক্ট করুন। Play বাটনে মিনি প্লেয়ারে শুনতে পারেন অথবা পছন্দের কোয়ালিটি বেছে Start Download টিপলেই মূল অ্যাপে থেকেই তাৎক্ষণিক ডাউনলোড শুরু হবে।</string>
+    <string name="about_guide_step_2">২. লিংক পেস্ট করে ডাউনলোড:\nযেকোনো লিংক কপি করে হোম স্ক্রিনে পেস্ট করুন এবং সব অডিও ও ভিডিও কোয়ালিটির এমবি সাইজ দেখে ডাউনলোড করুন।</string>
+    <string name="about_guide_step_3">৩. বাটন ফোন ও স্মার্টফোন সাপোর্ট:\nবাটন ফোনের জন্য 48k MP3 এবং 144p/240p 3GP থেকে শুরু করে স্মার্টফোনের 128k–320k MP3, M4A, WAV এবং 360p–4K HD MP4 পর্যন্ত সব সাইজ রয়েছে।</string>
+    <string name="about_guide_step_4">৪. পরিচ্ছন্ন ফোল্ডার ব্যবস্থা:\nঅডিও গান সরাসরি Internal Storage / Fast DL / Audio ফোল্ডারে এবং ভিডিও Internal Storage / Fast DL / Video ফোল্ডারে কোনো বাড়তি অপ্রয়োজনীয় ফাইল ছাড়াই জমা হয়।</string>
+    <string name="about_guide_step_5">৫. রানিং, পজ ও পুনরায় শুরু:\nরানিং ট্যাবে শতাংশ, কত MB ডাউনলোড হয়েছে এবং স্পিড দেখা যায়। পজ করলে ইন্টারাপ্টেড ট্যাবে যায় এবং সেখান থেকে ঠিক যেখান থেকে থেমেছিল সেখান থেকেই আবার শুরু করা যায়।</string>
+    <string name="about_guide_step_6">৬. স্মার্ট অটো-রিকভারি ও অটো আপডেট:\nনেটওয়ার্ক ড্রপ বা লিংক মেয়াদ শেষ হলেও অটোমেটিক রিকভারি হয় এবং নতুন ভার্সন এলে নিরাপদে ইন-অ্যাপ আপডেট পাওয়া যায়।</string>
+
+    <string name="support_title">সমস্যা বা বাগ রিপোর্ট</string>
+    <string name="bug_report_prompt">এতে যদি কোনো বাগ বা কোনো সমস্যা পান তবে হোয়াটসঅ্যাপে যোগাযোগ করুন অথবা ইমেইল করুন।</string>
+    <string name="whatsapp_button">হোয়াটসঅ্যাপ</string>
+    <string name="email_button">ইমেইল লিখুন</string>
+    <string name="email_subject">Fast DL v2.1.2 - বাগ রিপোর্ট / সহায়তা</string>
+    <string name="whatsapp_not_installed">এই ফোনে হোয়াটসঅ্যাপ ইনস্টল করা নেই।</string>
+    <string name="email_client_missing">এই ফোনে কোনো ইমেইল অ্যাপ পাওয়া যায়নি।</string>
+
+    <string name="analyzing_link">লিংক বিশ্লেষণ করা হচ্ছে…</string>
+    <string name="fetching_formats">অডিও ও ভিডিও কোয়ালিটি লোড হচ্ছে…</string>
+    <string name="section_music">মিউজিক / অডিও</string>
+    <string name="section_video">ভিডিও</string>
+    <string name="start_download">ডাউনলোড শুরু করুন</string>
+    <string name="download_started_title">ডাউনলোড শুরু হয়েছে</string>
+    <string name="download_started_confirm_msg">ব্যাকগ্রাউন্ডে ডাউনলোড চলছে। আগের স্ক্রিনে ফিরে যেতে নিচের ওকে বাটনে ক্লিক করুন।</string>
+    <string name="ok_continue">ওকে / চালিয়ে যান</string>
+
+    <string name="new_version_available">নতুন ভার্সন পাওয়া গেছে</string>
+    <string name="mandatory_update_desc">অ্যাপটির নতুন ভার্সন প্রকাশিত হয়েছে। ফাস্ট ডিএল ব্যবহার চালিয়ে যেতে অবশ্যই আপডেট করুন।</string>
+    <string name="download_update">ডাউনলোড</string>
+    <string name="install_update">ইনস্টল করুন</string>
+    <string name="not_now">এখন নয়</string>
+    <string name="mandatory_update_blocked">আপডেট বাধ্যতামূলক! নতুন ভার্সন ছাড়া অ্যাপ ব্যবহার করা যাবে না।</string>
+    <string name="downloading_update">আপডেট ডাউনলোড হচ্ছে: %1$d%% (%2$s)</string>
+    <string name="install_permission_needed">অনুগ্রহ করে Unknown Apps ইনস্টল অনুমতি দিন, তারপর ইনস্টল চাপুন।</string>
+    <string name="sha256_mismatch">ডাউনলোড করা APK যাচাই ব্যর্থ হয়েছে। আবার চেষ্টা করুন।</string>
+
+    <string name="notif_channel_downloads">ফাস্ট ডিএল ডাউনলোড</string>
+    <string name="download_in_progress">মিডিয়া ডাউনলোড হচ্ছে…</string>
+    <string name="download_complete">ডাউনলোড সম্পন্ন হয়েছে</string>
+
+    <string name="err_wifi_only">থেমে গেছে: সেটিংসে শুধু Wi-Fi মোড চালু আছে।</string>
+    <string name="err_mobile_only">থেমে গেছে: সেটিংসে শুধু Mobile Data মোড চালু আছে।</string>
+    <string name="err_no_internet">ইন্টারনেট সংযোগ নেই।</string>
+
+    <string name="cancel">বাতিল</string>
+    <string name="share_app_friend">বন্ধুকে অ্যাপ শেয়ার করুন</string>
+    <string name="share_apk_file">সরাসরি APK ফাইল শেয়ার করুন</string>
+    <string name="share_app_link">ডাউনলোড লিংক শেয়ার করুন</string>
+    <string name="share_preparing_apk">শেয়ার করার জন্য Fast DL APK প্রস্তুত হচ্ছে…</string>
+    <string name="share_app_message">Fast DL %1$s ডাউনলোড করুন — ডেভেলপার MD Azim নির্মিত দ্রুতগতির ভিডিও ও অডিও ডাউনলোডার:\n%2$s</string>
+    <string name="battery_optimization_title">ব্যাকগ্রাউন্ড ডাউনলোড স্পিড</string>
+    <string name="battery_optimization_desc">বড় ফাইল ডাউনলোডের সময় অ্যাপ যেন বন্ধ না হয় (Samsung, Xiaomi, Realme, Vivo, Infinix, Tecno, Itel, Oppo, Symphony, Walton), তার জন্য আনরেস্ট্রিক্টেড অনুমতি দিন।</string>
+    <string name="battery_optimization_btn">ব্যাকগ্রাউন্ড ডাউনলোড চালু করুন</string>
+    <string name="battery_already_unrestricted">ব্যাকগ্রাউন্ড ডাউনলোড সম্পূর্ণ সক্রিয় আছে</string>
+    <string name="email_subject_fmt">Fast DL %1$s - বাগ রিপোর্ট / সহায়তা</string>
+    <string name="settings_concurrency_title">একসাথে সর্বোচ্চ ডাউনলোড সংখ্যা</string>
+    <string name="concurrency_auto">অটো (Wi-Fi: ৩টি / মোবাইল ডেটা: ২টি)</string>
+    <string name="concurrency_1">একসাথে ১টি ফাইল</string>
+    <string name="concurrency_2">একসাথে সর্বোচ্চ ২টি ফাইল</string>
+    <string name="concurrency_3">একসাথে সর্বোচ্চ ৩টি ফাইল</string>
+    <string name="download_queued">কিউতে অপেক্ষমাণ…</string>
+    <string name="share_media">শেয়ার</string>
+    <string name="playlist_detected_banner">এই লিংকের সাথে সম্পূর্ণ প্লেলিস্ট রয়েছে</string>
+    <string name="playlist_open_btn">প্লেলিস্ট লোড</string>
+    <string name="select_all">সব সিলেক্ট</string>
+    <string name="deselect_all">সব বাদ দিন</string>
+    <string name="playlist_default_quality">সব গানের ডিফল্ট কোয়ালিটি:</string>
+    <string name="playlist_tracks_count">%1$d / %2$dটি সিলেক্টেড</string>
+    <string name="playlist_download_total">ডাউনলোড (%1$s)</string>
+    <string name="playlist_fetching">প্লেলিস্টের সব গান লোড হচ্ছে…</string>
+    <string name="playlist_empty">প্লেলিস্টে কোনো ডাউনলোডযোগ্য গান পাওয়া যায়নি।</string>
+    <string name="playlist_pick_track_format">এই গানের কোয়ালিটি বাছুন</string>
+    <string name="playlist_loading_track_formats">আসল ফরম্যাট ও MB সাইজ লোড হচ্ছে…</string>
+    <string name="preset_m4a">M4A অডিও</string>
+    <string name="preset_mp3_128">MP3 128k</string>
+    <string name="preset_mp3_320">MP3 320k</string>
+    <string name="preset_360p">360p MP4</string>
+    <string name="preset_720p">720p HD</string>
+    <string name="preset_1080p">1080p FHD</string>
+    <string name="total_mb_fmt">মোট: %1$s</string>
+    <string name="mini_player_rewind_10">-১০সে.</string>
+    <string name="mini_player_forward_10">+১০সে.</string>
+    <string name="mini_player_prev">আগের</string>
+    <string name="mini_player_next">পরের</string>
+    <string name="mini_player_download">ডাউনলোড</string>
+    <string name="mini_player_close">বন্ধ করুন</string>
+    <string name="mini_player_buffering">মিডিয়া লোড হচ্ছে…</string>
+    <string name="mini_player_playing">ব্যাকগ্রাউন্ডে চলছে</string>
+    <string name="mini_player_paused">বিরতি (Paused)</string>
+    <string name="mini_player_audio_only">ব্যাকগ্রাউন্ড ও স্ক্রিন-অফ প্লে সচল</string>
+    <string name="mini_player_stream_error">মিডিয়া প্লে করা যায়নি</string>
+    <string name="notif_channel_playback">Fast DL ব্যাকগ্রাউন্ড প্লেয়ার</string>
+    <string name="whats_new_title">এই ভার্সনে নতুন যা এসেছে</string>
+</resources>
