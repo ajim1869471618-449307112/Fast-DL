@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "v2.1.2",
+  "versionCode": 4,
+  "versionName": "v2.2.3",
   "forceUpdate": true,
-  "apkUrl": "https://github.com/ajim1869471618-449307112/Fast-DL/raw/main/release/Fast-DL-v2.1.2-release.apk",
-  "sha256": "7ed3e13a902306676cee9f3e47cc6ebfda80e8d6f8426448683e9b94df75142e",
-  "sizeBytes": 59408815,
-  "changelog": "### What's New in Fast DL v2.1.2\n- YouTube Playlist Batch Downloader: Load full playlists with Select All, per-track checkboxes, global quality presets, individual track quality/MB picker, and live Total MB on the Download button\n- Universal Play & Popup Mini-Player: Play audio or video directly in a floating overlay popup over YouTube, TikTok, Facebook, Suno AI, or Chrome with Play/Pause, -10s, +10s, Previous, Next, Download, Close, lock-screen controls, screen-off playback, and wired/Bluetooth headphone button support\n- Expanded Public Platforms: Full support for Suno AI, StarMaker, Reddit, Pinterest, SoundCloud, Vimeo, and web media alongside YouTube, Facebook, TikTok, Instagram, and X\n- Complete Formats & Audio Languages: Authentic M4A, MP3 (48k–320k), WEBM/OPUS, WAV, dubbed audio tracks, 144p–4K HDR/60fps video, and automatic last-used quality memory\n- Zero-Fail Parallel Turbo Engine: Auto-refresh expired stream URLs cleanly, unlimited smart queue (1–3 concurrent), container-safe muxing, instant Download Start, and Completed Share\n- Lighter arm64-v8a Build: 64-bit native architecture (~56.7 MB APK), 1.2s fast launch, low-RAM optimization, and APK Signature Schemes v2 + v3 + v4"
+  "apkUrl": "https://github.com/ajim1869471618-449307112/Fast-DL/raw/main/release/Fast-DL-v2.2.3-release.apk",
+  "sha256": "c996e37b433a6d027dfb8003456e950fe94834c332a53de7632ed062c61786d4",
+  "sizeBytes": 59420603,
+  "changelog": "### What's New in Fast DL v2.2.3\n- Website PDF & Image Download Support: Detect and download direct .pdf, .jpg, .png, .webp, .gif links and webpage PDFs / og:image / hi-res images with real pre-download byte size probing\n- Smart Storage Routing: Images save to Pictures/FastDL (MediaStore.Images for instant Gallery indexing) and PDFs save to Download/FastDL/Documents with Open & Share actions\n- Native JNI UTF-8/UTF-16 Crash Fix: Codepoint-safe filename sanitization and UTF-16 JNI bridges prevent SIGABRT crashes on Bangla, Hindi, Arabic, and emoji media titles\n- Exact File Size & Zero Corrupt Saves: Fixed 0 B completed size bug, enforced strict EOF and length verification on segmented & single streams, and fixed double-counted adaptive MB totals\n- Faster Link Analysis & Fail-Fast Tracks: yt-dlp updates asynchronously off the extraction path, adaptive companion tracks abort immediately on failure, and Original audio tracks always take priority over dubbed tracks\n- Background Stability & ANR Elimination: Immediate Media3 foreground notification avoids Android 12-16 FGS timeout crashes, Release R8 preserves pause/resume state, and file deletions run off the UI thread"
 }
